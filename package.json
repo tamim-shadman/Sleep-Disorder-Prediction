@@ -1,17 +1,17 @@
 {
   "name": "somnopulse-ai",
   "version": "2.2.0",
-  "description": "SomnoPulse AI - Clinical-Grade Sleep Disorder Prediction & Sleep Health Intelligence Platform",
+  "description": "SomnoPulse AI - Sleep assessment research prototype",
   "main": "server/server.js",
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tamim-shadman/Sleep-Disorder-Prediction.git"
+    "url": "git+https://github.com/tamim-shadman/somnopulse-sleep-assessment.git"
   },
   "bugs": {
-    "url": "https://github.com/tamim-shadman/Sleep-Disorder-Prediction/issues"
+    "url": "https://github.com/tamim-shadman/somnopulse-sleep-assessment/issues"
   },
-  "homepage": "https://github.com/tamim-shadman/Sleep-Disorder-Prediction#readme",
+  "homepage": "https://github.com/tamim-shadman/somnopulse-sleep-assessment#readme",
   "engines": {
     "node": ">=18.0.0",
     "npm": ">=9.0.0"

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="232" viewBox="0 0 1180 232" role="img" aria-label="SomnoPulse">
+<rect width="1180" height="232" rx="18" fill="#101e2e"/>
+<g fill="none" stroke="#8ce4d5" stroke-width="1.6" opacity=".84">
+<ellipse cx="895" cy="115" rx="16.05263157894737" ry="93" transform="rotate(0.47368421052631576 950 115)"/>
+<ellipse cx="900" cy="115" rx="22.105263157894736" ry="93" transform="rotate(0.9473684210526315 950 115)"/>
+<ellipse cx="905" cy="115" rx="28.157894736842103" ry="93" transform="rotate(1.4210526315789473 950 115)"/>
+<ellipse cx="910" cy="115" rx="34.21052631578947" ry="93" transform="rotate(1.894736842105263 950 115)"/>
+<ellipse cx="915" cy="115" rx="40.263157894736835" ry="93" transform="rotate(2.3684210526315788 950 115)"/>
+<ellipse cx="920" cy="115" rx="46.315789473684205" ry="93" transform="rotate(2.8421052631578947 950 115)"/>
+<ellipse cx="925" cy="115" rx="52.368421052631575" ry="93" transform="rotate(3.31578947368421 950 115)"/>
+<ellipse cx="930" cy="115" rx="58.421052631578945" ry="93" transform="rotate(3.789473684210526 950 115)"/>
+<ellipse cx="935" cy="115" rx="64.47368421052632" ry="93" transform="rotate(4.263157894736842 950 115)"/>
+<ellipse cx="940" cy="115" rx="70.52631578947367" ry="93" transform="rotate(4.7368421052631575 950 115)"/>
+<ellipse cx="945" cy="115" rx="76.57894736842105" ry="93" transform="rotate(5.210526315789474 950 115)"/>
+<ellipse cx="950" cy="115" rx="82.63157894736841" ry="93" transform="rotate(5.684210526315789 950 115)"/>
+<ellipse cx="955" cy="115" rx="88.6842105263158" ry="93" transform="rotate(6.157894736842105 950 115)"/>
+<ellipse cx="960" cy="115" rx="94.73684210526315" ry="93" transform="rotate(6.63157894736842 950 115)"/>
+<ellipse cx="965" cy="115" rx="100.78947368421053" ry="93" transform="rotate(7.105263157894737 950 115)"/>
+<ellipse cx="970" cy="115" rx="106.84210526315789" ry="93" transform="rotate(7.578947368421052 950 115)"/>
+<ellipse cx="975" cy="115" rx="112.89473684210526" ry="93" transform="rotate(8.052631578947368 950 115)"/>
+<ellipse cx="980" cy="115" rx="118.94736842105263" ry="93" transform="rotate(8.526315789473683 950 115)"/>
+<ellipse cx="985" cy="115" rx="125" ry="93" transform="rotate(9 950 115)"/>
+</g>
+<path d="M54 68h32" stroke="#8ce4d5" stroke-width="4"/>
+<text x="103" y="74" font-family="monospace" font-size="19" letter-spacing="3" fill="#8ce4d5">HEALTH INFORMATICS</text>
+<text x="51" y="157" font-family="Arial, sans-serif" font-size="62" font-weight="700" fill="#f8fafc">SomnoPulse</text>
+</svg>

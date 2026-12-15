@@ -21,7 +21,7 @@ This project and everyone participating in it is governed by the [SomnoPulse AI 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/tamim-shadman/Sleep-Disorder-Prediction.git
+   git clone https://github.com/tamim-shadman/somnopulse-sleep-assessment.git
    cd Sleep-Disorder-Prediction
    ```
 
